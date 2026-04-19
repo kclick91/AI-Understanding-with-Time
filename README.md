@@ -18,6 +18,8 @@
 10. [Architectural Proposals](#10-architectural-proposals)
 11. [Open Problems and Research Directions](#11-open-problems-and-research-directions)
 12. [Glossary of Key Concepts](#12-glossary-of-key-concepts)
+13. [Summary: 18-Sentence Overview of This Document](#13-summary-18-sentence-overview-of-this-document)
+14. [The 10 Hardest Concepts: Three Levels of Explanation](#14-the-10-hardest-concepts-three-levels-of-explanation)
 
 ---
 
